@@ -1,0 +1,17 @@
+name: zeroreg
+channels:
+  - pytorch
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.9
+  - numpy>=1.24
+  - scipy>=1.10
+  - matplotlib>=3.6
+  - pillow>=9.5
+  - pip
+  - pytorch>=1.13
+  - torchvision>=0.14
+  - pyvips>=2.2
+  - pip:
+      - opencv-contrib-python>=4.7.0.68

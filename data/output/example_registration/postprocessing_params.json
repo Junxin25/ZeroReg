@@ -1,0 +1,93 @@
+{
+  "source": "/home/junxinfu/registration/Model/ZeroReg/data/mice04_cd31_647_20X_S1_C4_CV_00000-1.tif",
+  "target": "/home/junxinfu/registration/Model/ZeroReg/data/mice04_invitro_20X_S1_C4_CV_00000.tif",
+  "num_matches": 0,
+  "registration_time": 19.6812686920166,
+  "transform_type": "affine",
+  "initial_transform": [
+    [
+      [
+        1.0186259746551514,
+        -0.2250722348690033,
+        -0.565444827079773
+      ],
+      [
+        0.24685120582580566,
+        1.018471121788025,
+        -0.278342068195343
+      ]
+    ]
+  ],
+  "affine_fullres_output_to_input": [
+    [
+      1.0186259746551514,
+      -0.22451386888356487,
+      -301.5587615966797
+    ],
+    [
+      0.2472920221815477,
+      1.0177587216567838,
+      -457.49363565869425
+    ]
+  ],
+  "displacement_field_size": [
+    337,
+    336
+  ],
+  "source_original_size": [
+    1680,
+    1683
+  ],
+  "target_original_size": [
+    2835,
+    2049
+  ],
+  "source_registration_size": [
+    336,
+    337
+  ],
+  "target_registration_size": [
+    567,
+    410
+  ],
+  "preprocessing": {
+    "preprocessing_function": "basic_preprocessing",
+    "initial_resampling": true,
+    "initial_resolution": 2048,
+    "normalization": true,
+    "convert_to_gray": true,
+    "clahe": true,
+    "save_results": true,
+    "flip_intensity": true
+  },
+  "postprocessing": {
+    "source_resample_ratio": 0.2,
+    "target_resample_ratio": 0.2,
+    "pad_value": 0.0,
+    "source_original_size": [
+      1680,
+      1683
+    ],
+    "target_original_size": [
+      2835,
+      2049
+    ],
+    "source_working_size": [
+      336,
+      337
+    ],
+    "target_working_size": [
+      567,
+      410
+    ],
+    "initial_resampling": true,
+    "initial_resolution": 2048
+  },
+  "nonrigid_registration": {},
+  "warped_source": "/home/junxinfu/registration/Model/ZeroReg/data/output/example_registration/temp/Example/Results_Final/warped_source.tiff",
+  "affine_transform": "/home/junxinfu/registration/Model/ZeroReg/data/output/example_registration/temp/Example/Results_Final/affine_transform.npz",
+  "displacement_field_npz": "/home/junxinfu/registration/Model/ZeroReg/data/output/example_registration/temp/Example/Results_Final/displacement_field.npz",
+  "displacement_field_mha": "/home/junxinfu/registration/Model/ZeroReg/data/output/example_registration/temp/Example/Results_Final/displacement_field.mha",
+  "overlay_before": "/home/junxinfu/registration/Model/ZeroReg/data/output/example_registration/temp/Example/Results_Final/overlay_before.png",
+  "overlay_after": "/home/junxinfu/registration/Model/ZeroReg/data/output/example_registration/temp/Example/Results_Final/overlay_after.png"
+}

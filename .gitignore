@@ -1,0 +1,25 @@
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Large model checkpoints should be downloaded or linked by the user.
+weights/*.pth
+weights/*.pt
+weights/*.tar
+weights/*.ckpt
+
+# Local experiment outputs.
+outputs/
+results/
+docs/
+runs/
+*.npz
+*.npy

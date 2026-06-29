@@ -1,0 +1,8 @@
+numpy>=1.24.1
+scipy>=1.10.1
+matplotlib>=3.6.2
+Pillow>=9.5.0
+opencv-contrib-python>=4.7.0.68
+torch>=1.13.1
+torchvision>=0.14.1
+pyvips>=2.2.1

@@ -1,0 +1,30 @@
+Image loading finished.
+Source shape: (336, 337)
+Target shape: (567, 410)
+Loading time: 0.84967041015625 seconds.
+Preprocessing finished.
+Preprocessed source shape: (337, 336)
+Preprocessed target shape: (410, 567)
+Preprocessing time: 0.004295825958251953 seconds.
+Preprocessing saved.
+Initial registration finished.
+Initial registration time: 20.72963809967041 seconds.
+Initial alignment saved.
+Nonrigid registration saved.
+Total registration time: 21.721291542053223 seconds.
+Final results saved.
+Image loading finished.
+Source shape: (336, 337)
+Target shape: (567, 410)
+Loading time: 0.0376279354095459 seconds.
+Preprocessing finished.
+Preprocessed source shape: (337, 336)
+Preprocessed target shape: (410, 567)
+Preprocessing time: 0.005442380905151367 seconds.
+Preprocessing saved.
+Initial registration finished.
+Initial registration time: 19.502191066741943 seconds.
+Initial alignment saved.
+Nonrigid registration saved.
+Total registration time: 19.6812686920166 seconds.
+Final results saved.

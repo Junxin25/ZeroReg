@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+title: "ZeroReg: A Histology Image Registration Framework"
+message: "If you use ZeroReg in your research, please cite this software and the associated paper."
+type: software
+
+authors:
+  - family-names: "Fu"
+    given-names: "Junxin"
+
+repository-code: "https://github.com/Junxin25/ZeroReg"
+url: "https://github.com/Junxin25/ZeroReg"
+
+version: "1.0.0"
+date-released: "2026-06-25"
+
+keywords:
+  - image registration
+  - histology
+  - medical image analysis
+  - feature matching
+  - graph matching
+  - ZeroReg
+
+license: MIT
+
+preferred-citation:
+  type: article
+  title: "A generalized zero-shot framework for cross-scale and multimodal biomedical image registration"
+  authors:
+    - family-names: "Fu"
+      given-names: "Junxin"
+  year: 2026
